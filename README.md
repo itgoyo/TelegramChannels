@@ -15,6 +15,7 @@
 | **快搜** | [@kuai](https://t.me/kuai?start=a_3B44YPB) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **新币搜索** | [@xbso](https://t.me/xbso1?start=a_7202424896) | 搜索群、频道、影视、音乐、新闻等内容 |
 | **搜啦** | [@soula](https://t.me/soula?start=a_7202424896) | 可以轻松搜索Telegram群组、频道，以及视频、音乐等各种资源 |
+| **秒搜** | [@miao6bot](https://t.me/miao6bot?start=seo) | Telegram 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源；网页版：[miao6bot.cc](https://miao6bot.cc/) |
 
 ### 搜索群
 
